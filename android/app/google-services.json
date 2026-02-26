@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "585939368486",
+    "project_id": "myapp-95320",
+    "storage_bucket": "myapp-95320.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:585939368486:android:3ec7271a8bbc01f4d744e7",
+        "android_client_info": {
+          "package_name": "com.example.skillnet"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDSRuU1kpwmigk6CBUCtS_gSDDpblh9InE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
